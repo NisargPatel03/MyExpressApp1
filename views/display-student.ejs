@@ -1,0 +1,20 @@
+<table border="1">
+    <tr>
+        <td>Name</td>
+        <td>Email</td>
+        <td>Phone</td>
+    </tr>
+    <% for(var i=0; i<myData.length; i++){ %>
+        <tr>
+            <td>
+                <%= myData[i].sname %>
+            </td>
+            <td>
+                <%= myData[i].semail %>
+            </td>
+            <td>
+                <%= myData[i].smobile %>
+            </td>
+        </tr>
+    <% } %>
+</table>
